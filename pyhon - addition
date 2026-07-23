@@ -1,0 +1,9 @@
+# Create two variables
+num1 = 5
+num2 = 3
+
+# Add them together
+result = num1 + num2
+
+# Print the result
+print(result)  # Output: 8
